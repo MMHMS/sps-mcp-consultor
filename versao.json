@@ -1,0 +1,298 @@
+{
+  "produto": "SPS MCP Consultor",
+  "versao": "0.4.210",
+  "data": "2026-12-02",
+  "novidades": [
+    "Acesso remoto: o servidor não troca mais de resolução quando a janela muda de tamanho (a barra de tarefas do servidor sumia e botões do SAP ficavam fora da tela)",
+    "Janela maximizada: imagem nítida",
+    "janela menor: a imagem encolhe para caber"
+  ],
+  "historico": [
+    {
+      "versao": "0.4.209",
+      "data": "2026-12-02",
+      "novidades": [
+        "VPN: quando o FortiClient trava (por exemplo parado em Desconectando), o SPS Connect fecha e abre o FortiClient sozinho antes de conectar",
+        "Botão direito no ícone da VPN: Reiniciar FortiClient"
+      ]
+    },
+    {
+      "versao": "0.4.208",
+      "data": "2026-12-01",
+      "novidades": [
+        "Ícone novo do cubo também no atalho e na barra das máquinas em que o Windows bloqueia o SPS Connect.exe"
+      ]
+    },
+    {
+      "versao": "0.4.207",
+      "data": "2026-12-01",
+      "novidades": [
+        "Windows 11 com o Controle Inteligente de Aplicativos ligado: o programa abre sem o SPS Connect.exe (que o Windows bloqueava), pelo atalho e pelo ícone fixado"
+      ]
+    },
+    {
+      "versao": "0.4.206",
+      "data": "2026-12-01",
+      "novidades": [
+        "Corrigido: o instalador ficava parado na etapa 1 quando o SPS Connect estava aberto (agora fecha o programa e segue)"
+      ]
+    },
+    {
+      "versao": "0.4.205",
+      "data": "2026-12-01",
+      "novidades": [
+        "Corrigido: o instalador parava em os testes falharam quando havia cópias de versões antigas na pasta",
+        "Instalador avisa para fechar o Claude quando o driver do SAP HANA está em uso"
+      ]
+    },
+    {
+      "versao": "0.4.204",
+      "data": "2026-12-01",
+      "novidades": [
+        "Depois de atualizar ou reinstalar, abrir o atalho sempre troca a janela antiga (mesmo escondida perto do relógio ou instalada em outra pasta) pela nova",
+        "O instalador funciona com o Claude aberto e não reinstala o que já está instalado",
+        "Corrigido: o aviso Processando novo não aparecia"
+      ]
+    },
+    {
+      "versao": "0.4.203",
+      "data": "2026-12-01",
+      "novidades": [
+        "Depois de atualizar, abrir o atalho troca a janela antiga (que ficava escondida perto do relógio) pela nova: não precisa reiniciar o computador"
+      ]
+    },
+    {
+      "versao": "0.4.202",
+      "data": "2026-12-01",
+      "novidades": [
+        "Atualização automática: quando sair versão nova, o SPS Connect se atualiza, fecha e abre de novo sozinho (ao abrir e a cada hora). Nunca no meio do trabalho: com servidor conectado ou cadastro sem salvar, ele espera ficar livre"
+      ]
+    },
+    {
+      "versao": "0.4.201",
+      "data": "2026-12-01",
+      "novidades": [
+        "Corrigido: o programa voltou a poder ser fixado na barra de tarefas (com o nome SPS Connect e o ícone novo)"
+      ]
+    },
+    {
+      "versao": "0.4.200",
+      "data": "2026-12-01",
+      "novidades": [
+        "Abre numa página inicial limpa (não abre mais o primeiro cliente da lista)",
+        "Ao desconectar ou destacar um servidor, a tela volta para o cadastro que estava aberto, sem mostrar a grade com todos os servidores",
+        "Ícone e nome novos também no item da barra de tarefas (trocados sozinhos)"
+      ]
+    },
+    {
+      "versao": "0.4.199",
+      "data": "2026-12-01",
+      "novidades": [
+        "Novo nome: SPS Connect. O conector no Claude passa a se chamar sps-connect e é ajustado sozinho na primeira abertura, com as permissões que você já tinha liberado (depois, feche e abra o Claude)",
+        "Abre sem a janela preta do PowerShell, com o ícone novo do cubo",
+        "os atalhos da Área de Trabalho e da barra de tarefas são trocados sozinhos",
+        "Carregando liso em todo o programa (abertura, Processando, Conectando do acesso remoto): o cartão roda separado e não engasga",
+        "Senha errada fica em vermelho e o campo treme, em qualquer campo de senha",
+        "Visual mais limpo: botões arredondados, menos texto nos cartões (explicação no i), abas só com o nome do servidor",
+        "Login geral do acesso remoto no topo da tela, valendo para todos os servidores sem login próprio",
+        "Zoom padrão para todos os servidores (botão direito > Zoom da tela)",
+        "Integrações e Administração abrem mais rápido",
+        "a pasta da lista abre na hora",
+        "Esc fecha as janelinhas e Enter confirma",
+        "Corrigido: o Salvar sumia ao tirar uma linha do acesso remoto"
+      ]
+    },
+    {
+      "versao": "0.4.198",
+      "data": "2026-12-01",
+      "novidades": [
+        "Configurador abre mais rápido: as peças internas são preparadas uma vez e guardadas (antes, 5 a 6 s a cada abertura)",
+        "Aviso de abertura que se mexe enquanto carrega",
+        "Aba Servidores retirada: o configurador abre no primeiro cliente",
+        "Lista de clientes, grade e ícone da VPN mais leves (a tela não engasga mais a cada segundo)",
+        "Aba Administração abre na hora depois da primeira vez (antes, 4 a 7 s a cada clique)",
+        "Corrigido o erro do .NET ao desistir de conectar um servidor em 90 s"
+      ]
+    },
+    {
+      "versao": "0.4.197",
+      "data": "2026-11-30",
+      "novidades": [
+        "Ações da IA no servidor de teste: Delete, Backspace, Ctrl+A, Ctrl+C, Ctrl+V, Ctrl+X, Ctrl+Z, Ctrl+S e clique segurando Ctrl (sempre com o cartão de confirmação e nunca em produção)",
+        "VPN: quando o FortiClient volta para a tela de senha sem conectar, o configurador digita a senha e aperta Enter de novo sozinho",
+        "Busca na base de conhecimento mais leve e rápida: roda em processo separado, que sai sozinho depois de 10 min parado (o conector de cada chat caiu de 1,8 GB para uns 90 MB)"
+      ]
+    },
+    {
+      "versao": "0.4.195",
+      "data": "2026-11-30",
+      "novidades": [
+        "Setinha do PRODUÇÃO e do QA na lista de clientes: encolhe só os acessos daquele servidor (antes fechava as pastas de todos os clientes)"
+      ]
+    },
+    {
+      "versao": "0.4.194",
+      "data": "2026-11-30",
+      "novidades": [
+        "Lista de clientes: setinha no PRODUÇÃO e no QA para encolher e expandir os acessos do servidor (lembra na próxima abertura)",
+        "Fixar o configurador na barra de tarefas agora reabre o configurador com o ícone da SPS (antes abria um PowerShell vazio)"
+      ]
+    },
+    {
+      "versao": "0.4.193",
+      "data": "2026-11-26",
+      "novidades": [
+        "Agrupador do servidor sempre pelo tipo: trocar o Ambiente muda para PRODUÇÃO ou QA na hora",
+        "ao salvar, nomes antigos do servidor viram PRODUÇÃO ou QA (o segundo do mesmo tipo vira QA 2). Abra cada servidor, confira o Ambiente e clique em Salvar"
+      ]
+    },
+    {
+      "versao": "0.4.192",
+      "data": "2026-11-26",
+      "novidades": [
+        "VPN no cadastro do servidor: VPN da SPS ou VPN do cliente (com VPN do cliente, o Claude nunca liga a da SPS e pede para você conectar a do cliente)",
+        "Testar tudo mais claro: se a Service Layer está no ar mas o usuário não entra numa base, aparece AVISO amarelo (pode salvar), não erro",
+        "Endereço do ASTER sempre preenchido no cadastro",
+        "E-mail com formatação (negrito, títulos, tabelas, régua, destaque, link) e assunto no padrão [CLIENTE] - assunto"
+      ]
+    },
+    {
+      "versao": "0.4.191",
+      "data": "2026-11-25",
+      "novidades": [
+        "Cadastro do servidor corrigido: o nome (agrupador) de um servidor que já existe nunca muda sozinho",
+        "Servidores sempre na ordem: Produção primeiro, depois QA",
+        "Seletor do Ambiente: Produção ou QA. Se o seu servidor mudou de nome na versão anterior, abra o cadastro e salve com o nome certo"
+      ]
+    },
+    {
+      "versao": "0.4.190",
+      "data": "2026-11-25",
+      "novidades": [
+        "Painel de servidores mais rápido e bonito: papel de parede, menu agrupado, botão Print e aviso de servidor cheio",
+        "Cadastro do servidor mais simples: só Ambiente (Produção ou QA)",
+        "Cartões de confirmação novos, com prévia completa antes de enviar e-mail ou chamado",
+        "Consultas mais seguras: sempre pelo banco e com limite de 60 segundos",
+        "E-mail pelo Outlook com assinatura, print no texto e anexos",
+        "Support User com o nome das empresas no SLD novo",
+        "ASTER: leitura dos assistentes e integrações e consulta só de leitura",
+        "Clicar e arrastar no servidor de teste, desligado por padrão (liga no cadastro, em Cliques da IA)"
+      ]
+    },
+    {
+      "versao": "0.4.141",
+      "data": "2026-11-19",
+      "novidades": [
+        "Lista de clientes: clicar no titulo do servidor (QA, PRODUCAO...) abre o cadastro desse servidor",
+        "Area de servidores: avisos no visual do programa e anel do conectando mais fluido"
+      ]
+    },
+    {
+      "versao": "0.4.140",
+      "data": "2026-11-19",
+      "novidades": [
+        "Abertura: se uma copia antiga ficou travada (clicava no atalho e nada abria), o programa encerra a travada e abre",
+        "Avisos e perguntas no visual do programa",
+        "Ctrl+S pergunta antes de salvar (Enter = Sim)",
+        "Botoes com efeito ao passar o mouse",
+        "Botao Print na barra do servidor (recorte de tela do seu Windows sem sair da sessao)",
+        "Service Layer recusada: o teste avisa quando o usuario do SAP esta bloqueado na empresa",
+        "Borda dos campos em janela larga e Salvar mostrando a etapa"
+      ]
+    },
+    {
+      "versao": "0.4.139",
+      "data": "2026-11-19",
+      "novidades": [
+        "Service Layer e SLD achados sozinhos em mais clientes (inclusive SAP 9.3 e nomes que o computador nao resolve: o conector pergunta ao banco do cliente)",
+        "Lista de clientes: pastas com desenho novo e o nome do servidor acima dos acessos remotos",
+        "Campos: o cursor comeca alinhado com a dica",
+        "Ctrl+S salva mostrando o aviso Processando",
+        "Limites maiores de bases e servidores por cliente"
+      ]
+    },
+    {
+      "versao": "0.4.138",
+      "data": "2026-11-19",
+      "novidades": [
+        "Service Layer com nome fora do DNS: o conector pergunta ao banco do próprio cliente de qual IP essa máquina está conectada (vale no chat também)",
+        "Teclado: Ctrl+S salva (cadastro, Integrações, Administração e janelas) e Enter aciona o botão principal das janelas",
+        "A roda do mouse em cima de uma lista aberta rola a lista, não a página"
+      ]
+    },
+    {
+      "versao": "0.4.137",
+      "data": "2026-11-19",
+      "novidades": [
+        "Service Layer com nome que não existe no DNS (ex.: connectsl): no Testar tudo o conector procura nos endereços vizinhos dos servidores do cadastro e só guarda o endereço depois que o login com a empresa do cliente passa",
+        "no chat ele usa o endereço já provado"
+      ]
+    },
+    {
+      "versao": "0.4.136",
+      "data": "2026-11-19",
+      "novidades": [
+        "ASTER, só leitura: o chat passa a ler relatórios, páginas do usuário e recursos, com filtro nas listas",
+        "Acesso remoto: a sessão já nasce do tamanho da tela e o primeiro login não cai mais",
+        "A bolinha do servidor fica verde quando conecta",
+        "Ao abrir um servidor aparece a logo com um anel girando",
+        "Lista de clientes: acessos remotos agrupados por servidor do cliente",
+        "Textos revistos"
+      ]
+    },
+    {
+      "versao": "0.4.135",
+      "data": "2026-11-19",
+      "novidades": [
+        "Service Layer cadastrada por nome curto que o computador não acha passa a responder (o conector acha o IP sozinho, uma por uma quando há várias)",
+        "SLD sem endereço no cadastro: o conector acha sozinho a máquina do SLD (a da Service Layer ou a do banco) e troca IP pelo nome da máquina",
+        "ASTER: base que usa outro usuário do ASTER continua com o login dela",
+        "Acesso remoto: o primeiro login não cai mais com a sessão foi encerrada"
+      ]
+    },
+    {
+      "versao": "0.4.134",
+      "data": "2026-11-19",
+      "novidades": [
+        "Buscas bem mais rápidas (login no SLD em menos de 1 segundo",
+        "Service Layers e TS em poucos segundos), sem aumentar a carga no banco do cliente",
+        "Buscar tudo do servidor procura os TS sempre e só acrescenta os que faltam",
+        "Buscar TS não deixa mais servidor de fora por demora na resposta"
+      ]
+    },
+    {
+      "versao": "0.4.133",
+      "data": "2026-11-19",
+      "novidades": [
+        "As opções de gravar pela Service Layer (POST, PATCH, DELETE, reiniciar) não somem mais ao salvar quando a primeira base do servidor é a de produção",
+        "ASTER: a lista de telas (applications) voltou a funcionar e aceita filtro",
+        "ASTER: consultas grandes (company_queries) não derrubam mais a conexão, vêm só da empresa da conexão e aceitam filtro",
+        "ASTER de produção pode ser lido",
+        "Empresa do ASTER com Produção no nome já vem marcada como produção"
+      ]
+    },
+    {
+      "versao": "0.4.132",
+      "data": "2026-11-19",
+      "novidades": [
+        "Login no SLD (Control Center) que usa o servidor de autenticação do SAP: agora entra com qualquer usuário cadastrado no SLD, como o navegador",
+        "No configurador, o teste do SLD não espera mais 30 minutos depois de uma recusa (para só depois de três recusas seguidas com a mesma senha)",
+        "Testar tudo tenta o login do SAP em até duas Service Layers"
+      ]
+    },
+    {
+      "versao": "0.4.131",
+      "data": "2026-11-19",
+      "novidades": [
+        "Login no SLD (Control Center) com qualquer usuário cadastrado nele, não só o B1SiteUser (antes era recusado com a senha certa)",
+        "Testar tudo tenta o login do SAP em até duas Service Layers antes de parar"
+      ]
+    }
+  ],
+  "arquivo": "pacote-0.4.210.json",
+  "tamanho": 2770833,
+  "sha256": "d384ea843c7dfc703129088d34256e8afe748e80ac6ac5396df20847357395c2",
+  "dependencias": "aceaa6bd981139b46f7dbb84fd0ca7bf17f2d1294bd1504e1c1ba9c5644e84c3",
+  "commit": "1610eed",
+  "assinatura": "w5CG5T4f7O34G1Wn8Zq+CbezfSBTm/XK2NsSVoN+e8dx+06QP0iDv3/DJiWIv0rQZe/vrMQw8yghlVELtF9rAw=="
+}
